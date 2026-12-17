@@ -6,7 +6,7 @@
 Prints or Shows current directory
 
 #### ls
-List information abot files 
+List information about files 
 
 #### cd 
 Change directory 
@@ -43,7 +43,7 @@ Print all the information abot certain system
 
 #### ip a 
 Shows or manipulates routing ,network devices ,interfaces and tunnels .
-If we want to know our ip address , simply we have to run thi command "ip addr" . it shows ip addresses assigned to all network interfaces .
+If we want to know our ip address , simply we have to run this command "ip addr" . it shows ip addresses assigned to all network interfaces .
 
 #### ifcongig
 It is basically used to configure network interfaces .
